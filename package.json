@@ -1,8 +1,10 @@
 {
-  "name": "monasfit-api",
+  "name": "monasfit-salud",
+  "version": "1.46.2",
   "private": true,
   "type": "module",
-  "version": "1.0.0",
-  "description": "API de la biblioteca compartida de ejercicios de MonasFIT SALUD",
-  "dependencies": { "@netlify/blobs": "^8.2.0" }
+  "description": "Rotación de equipos, reservas y prescripciones del Aula Ateca (IES Monastil)",
+  "dependencies": {
+    "@netlify/blobs": "^10.7.8"
+  }
 }
